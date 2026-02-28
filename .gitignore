@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Spark/Docker
+logs/
+*.log
+.DS_Store
